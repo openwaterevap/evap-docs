@@ -1,71 +1,107 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-         <loc>https://github.com/openwaterevap/evap-docs/</loc>
-         <lastmod>2026-09-14</lastmod>
+         <loc>https://docs.openwaterevap.net/</loc>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://github.com/openwaterevap/evap-docs/appendix/</loc>
-         <lastmod>2026-09-14</lastmod>
+         <loc>https://docs.openwaterevap.net/appendix/</loc>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://github.com/openwaterevap/evap-docs/changelog/</loc>
-         <lastmod>2026-09-14</lastmod>
+         <loc>https://docs.openwaterevap.net/changelog/</loc>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://github.com/openwaterevap/evap-docs/contact/</loc>
-         <lastmod>2026-09-14</lastmod>
+         <loc>https://docs.openwaterevap.net/contact/</loc>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://github.com/openwaterevap/evap-docs/examples/</loc>
-         <lastmod>2026-09-14</lastmod>
+         <loc>https://docs.openwaterevap.net/faq/</loc>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://github.com/openwaterevap/evap-docs/faq/</loc>
-         <lastmod>2026-09-14</lastmod>
+         <loc>https://docs.openwaterevap.net/license/</loc>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://github.com/openwaterevap/evap-docs/license/</loc>
-         <lastmod>2026-09-14</lastmod>
+         <loc>https://docs.openwaterevap.net/methods/</loc>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://github.com/openwaterevap/evap-docs/methods/</loc>
-         <lastmod>2026-09-14</lastmod>
+         <loc>https://docs.openwaterevap.net/overview/</loc>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://github.com/openwaterevap/evap-docs/overview/</loc>
-         <lastmod>2026-09-14</lastmod>
+         <loc>https://docs.openwaterevap.net/techstack/</loc>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://github.com/openwaterevap/evap-docs/databases/twdb_db/</loc>
-         <lastmod>2026-09-14</lastmod>
+         <loc>https://docs.openwaterevap.net/apis/overview/</loc>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://github.com/openwaterevap/evap-docs/databases/usbr_db/</loc>
-         <lastmod>2026-09-14</lastmod>
+         <loc>https://docs.openwaterevap.net/apis/Reclamation/appendix/</loc>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://github.com/openwaterevap/evap-docs/endpoints/info-endpoints/</loc>
-         <lastmod>2026-09-14</lastmod>
+         <loc>https://docs.openwaterevap.net/apis/Reclamation/authentication/</loc>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://github.com/openwaterevap/evap-docs/endpoints/metadata-endpoints/</loc>
-         <lastmod>2026-09-14</lastmod>
+         <loc>https://docs.openwaterevap.net/apis/Reclamation/examples/</loc>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://github.com/openwaterevap/evap-docs/endpoints/timeseries-endpoints/</loc>
-         <lastmod>2026-09-14</lastmod>
+         <loc>https://docs.openwaterevap.net/apis/Reclamation/getting-started/</loc>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://github.com/openwaterevap/evap-docs/started/authentication/</loc>
-         <lastmod>2026-09-14</lastmod>
+         <loc>https://docs.openwaterevap.net/apis/Reclamation/info-endpoints/</loc>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://github.com/openwaterevap/evap-docs/started/getting-started/</loc>
-         <lastmod>2026-09-14</lastmod>
+         <loc>https://docs.openwaterevap.net/apis/Reclamation/metadata-endpoints/</loc>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://github.com/openwaterevap/evap-docs/started/techstack/</loc>
-         <lastmod>2026-09-14</lastmod>
+         <loc>https://docs.openwaterevap.net/apis/Reclamation/timeseries-endpoints/</loc>
+         <lastmod>2026-12-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.openwaterevap.net/apis/Texas/appendix/</loc>
+         <lastmod>2026-12-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.openwaterevap.net/apis/Texas/authentication/</loc>
+         <lastmod>2026-12-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.openwaterevap.net/apis/Texas/examples/</loc>
+         <lastmod>2026-12-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.openwaterevap.net/apis/Texas/getting-started/</loc>
+         <lastmod>2026-12-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.openwaterevap.net/apis/Texas/info-endpoints/</loc>
+         <lastmod>2026-12-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.openwaterevap.net/apis/Texas/metadata-endpoints/</loc>
+         <lastmod>2026-12-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.openwaterevap.net/apis/Texas/timeseries-endpoints/</loc>
+         <lastmod>2026-12-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.openwaterevap.net/databases/reclamation_db/</loc>
+         <lastmod>2026-12-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.openwaterevap.net/databases/texas_db/</loc>
+         <lastmod>2026-12-30</lastmod>
     </url>
 </urlset>
