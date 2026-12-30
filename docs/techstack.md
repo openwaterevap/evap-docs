@@ -47,11 +47,18 @@ All system data is securely stored within a PostgreSQL database utilizing the Po
 
 FastAPI-based Application Programming Interfaces provide programmatic access to the geodatabases. Each project has its own API:
 
+<!-- OWEN-HIDE
 | Project     | Base URL | Documentation |
 |-------------|----------|---------------|
 | OWEN-TX     | [https://twdb.dri.edu](https://twdb.dri.edu) | [OWEN-TX API](apis/Texas/getting-started.md) |
 | OWEN-USBR   | [https://operevap.dri.edu](https://operevap.dri.edu) | [OWEN-USBR API](apis/Reclamation/getting-started.md) |
 | OWEN-CONUS  | [https://nasa-revap.dri.edu](https://nasa-revap.dri.edu) | [OWEN-CONUS API](apis/CONUS/getting-started.md) |
+-->
+
+| Project     | Base URL | Documentation |
+|-------------|----------|---------------|
+| OWEN-TX     | [https://twdb.dri.edu](https://twdb.dri.edu) | [OWEN-TX API](apis/Texas/getting-started.md) |
+| OWEN-USBR   | [https://operevap.dri.edu](https://operevap.dri.edu) | [OWEN-USBR API](apis/Reclamation/getting-started.md) |
 
 - Enables automated data retrieval and integration
 - Supports targeted data queries by reservoir, variable, and time period
@@ -60,11 +67,18 @@ FastAPI-based Application Programming Interfaces provide programmatic access to 
 
 Interactive web applications built using the Earth Engine JavaScript API:
 
+<!-- OWEN-HIDE
 | Project     | Web application |
 |-------------|-----------------|
 | OWEN-TX     | [https://dri-apps.projects.earthengine.app/view/twdb-reservoir-evaporation](https://dri-apps.projects.earthengine.app/view/twdb-reservoir-evaporation) |
 | OWEN-USBR   | [https://dri-apps.earthengine.app/view/bor-reservoir-evaporation](https://dri-apps.earthengine.app/view/bor-reservoir-evaporation) |
 | OWEN-CONUS  | [https://dri-apps.projects.earthengine.app/view/openwaterevap](https://dri-apps.projects.earthengine.app/view/openwaterevap) |
+-->
+
+| Project     | Web application |
+|-------------|-----------------|
+| OWEN-TX     | [https://dri-apps.projects.earthengine.app/view/twdb-reservoir-evaporation](https://dri-apps.projects.earthengine.app/view/twdb-reservoir-evaporation) |
+| OWEN-USBR   | [https://dri-apps.earthengine.app/view/bor-reservoir-evaporation](https://dri-apps.earthengine.app/view/bor-reservoir-evaporation) |
 
 - Facilitates visualization and exploration of reservoir evaporation data
 - Interactive mapping and data analysis capabilities

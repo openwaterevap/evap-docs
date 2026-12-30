@@ -28,11 +28,18 @@ OWEN datasets vary in geographic coverage, meteorological inputs, reservoir
 parameters, update frequency, and intended application. All datasets use DLEM
 to estimate evaporation.
 
+<!-- OWEN-HIDE
 | Dataset                                                                             | Coverage and purpose                                              | Status      |
 |-------------------------------------------------------------------------------------|-------------------------------------------------------------------|-------------|
 | [OWEN-TX database](databases/texas_db.md)                 | Texas water bodies                                                | Available   |
 | [OWEN-USBR database](databases/reclamation_db.md) | Reclamation water bodies                                          | Available   |
 | [OWEN-CONUS database](databases/conus_db.md) | More than 43,000 water bodies across the contiguous United States | Beta Status |
+-->
+
+| Dataset                                                                             | Coverage and purpose                                              | Status      |
+|-------------------------------------------------------------------------------------|-------------------------------------------------------------------|-------------|
+| [OWEN-TX database](databases/texas_db.md)                 | Texas water bodies                                                | Available   |
+| [OWEN-USBR database](databases/reclamation_db.md) | Reclamation water bodies                                          | Available   |
 
 
 ## Evaporation Databases

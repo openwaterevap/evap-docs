@@ -125,6 +125,13 @@ markdown_extensions:
 extra_css:
   - stylesheets/extra.css
 
+# OWEN-HIDE: OWEN-CONUS pages are kept in the repo but not built.
+# Remove this block to publish them again.
+exclude_docs: |
+  /apis/CONUS/
+  /databases/conus_db.md
+  /images/conus_waterbodies*
+
 # Page tree
 nav:
   - Home: overview.md
@@ -133,7 +140,8 @@ nav:
   - Databases:
       - OWEN-TX: databases/texas_db.md
       - OWEN-USBR: databases/reclamation_db.md
-      - OWEN-CONUS: databases/conus_db.md
+      # OWEN-HIDE
+#      - OWEN-CONUS: databases/conus_db.md
   - APIs:
       - Overview: apis/overview.md
       - OWEN-TX:
@@ -156,15 +164,16 @@ nav:
         - Examples: apis/Reclamation/examples.md
         - Appendix: apis/Reclamation/appendix.md
         - API Playground: https://playground.openwaterevap.net/
-      - OWEN-CONUS:
-        - Authentication: apis/CONUS/authentication.md
-        - Getting Started: apis/CONUS/getting-started.md
-        - Endpoints:
-          - Info Endpoints: apis/CONUS/info-endpoints.md
-          - Metadata Endpoints: apis/CONUS/metadata-endpoints.md
-          - Time Series Endpoints: apis/CONUS/timeseries-endpoints.md
-        - Examples: apis/CONUS/examples.md
-        - Appendix: apis/CONUS/appendix.md
+      # OWEN-HIDE
+#      - OWEN-CONUS:
+#        - Authentication: apis/CONUS/authentication.md
+#        - Getting Started: apis/CONUS/getting-started.md
+#        - Endpoints:
+#          - Info Endpoints: apis/CONUS/info-endpoints.md
+#          - Metadata Endpoints: apis/CONUS/metadata-endpoints.md
+#          - Time Series Endpoints: apis/CONUS/timeseries-endpoints.md
+#        - Examples: apis/CONUS/examples.md
+#        - Appendix: apis/CONUS/appendix.md
 #        - API Playground: https://nasa-revap.dri.edu/
 
   - FAQ: faq.md
